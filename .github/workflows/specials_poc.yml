@@ -1,0 +1,58 @@
+# Specials proof of concept: finds food and drink specials for a sample of
+# West Town bars and restaurants. Manual only (Actions tab > "Specials POC" >
+# "Run workflow"). Writes nothing to Supabase; results are a downloadable
+# artifact and a summary table on the run's page.
+
+name: Specials POC
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many places to check"
+        default: "20"
+
+jobs:
+  find-specials:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+    steps:
+      - name: Check secrets are set
+        run: |
+          for s in GOOGLE_PLACES_API_KEY ANTHROPIC_API_KEY; do
+            if [ -z "${!s}" ]; then
+              echo "::error::$s is not set. Add it under Settings > Secrets and variables > Actions."
+              exit 1
+            fi
+          done
+
+      - name: Check out the code
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r specials_poc/requirements.txt
+
+      - name: Run the offline tests
+        run: python -m pytest -q specials_poc
+
+      - name: Find specials
+        env:
+          LIMIT: ${{ inputs.limit }}
+        run: python specials_poc/find_specials.py --limit "$LIMIT"
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: specials-poc-results
+          path: specials_poc/output/
+          if-no-files-found: ignore

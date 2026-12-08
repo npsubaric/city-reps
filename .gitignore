@@ -219,3 +219,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 data/
+
+# Specials POC results (downloaded as a workflow artifact instead)
+specials_poc/output/
