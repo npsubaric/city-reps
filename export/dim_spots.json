@@ -210,38 +210,9 @@
       "inspection_count": 4,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": [
-        [
-          8.0,
-          22.0
-        ],
-        [
-          7.0,
-          22.0
-        ],
-        [
-          7.0,
-          22.0
-        ],
-        [
-          7.0,
-          22.0
-        ],
-        [
-          7.0,
-          22.0
-        ],
-        [
-          7.0,
-          25.0
-        ],
-        [
-          7.0,
-          25.0
-        ]
-      ],
-      "hours_source": "openstreetmap",
-      "osm_key": "node/11289313459"
+      "hours_week": null,
+      "hours_source": null,
+      "osm_key": null
     },
     {
       "spot_id": "bn-wicker",
@@ -553,38 +524,9 @@
       "inspection_count": 3,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": [
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ]
-      ],
-      "hours_source": "openstreetmap",
-      "osm_key": "node/6301631402"
+      "hours_week": null,
+      "hours_source": null,
+      "osm_key": null
     },
     {
       "spot_id": "center-order",
@@ -766,35 +708,9 @@
       "inspection_count": 3,
       "failed_inspection_count": 0,
       "inspector_marked_closed": false,
-      "hours_week": [
-        null,
-        [
-          8.0,
-          15.0
-        ],
-        [
-          8.0,
-          15.0
-        ],
-        [
-          8.0,
-          15.0
-        ],
-        [
-          8.0,
-          15.0
-        ],
-        [
-          8.0,
-          15.0
-        ],
-        [
-          8.0,
-          15.0
-        ]
-      ],
-      "hours_source": "openstreetmap",
-      "osm_key": "node/4697800145"
+      "hours_week": null,
+      "hours_source": null,
+      "osm_key": null
     },
     {
       "spot_id": "colectivo",
@@ -1096,38 +1012,9 @@
       "inspection_count": 1,
       "failed_inspection_count": 0,
       "inspector_marked_closed": false,
-      "hours_week": [
-        [
-          8.0,
-          12.0
-        ],
-        [
-          8.0,
-          12.0
-        ],
-        [
-          8.0,
-          12.0
-        ],
-        [
-          8.0,
-          12.0
-        ],
-        [
-          8.0,
-          12.0
-        ],
-        [
-          8.0,
-          12.0
-        ],
-        [
-          8.0,
-          12.0
-        ]
-      ],
-      "hours_source": "openstreetmap",
-      "osm_key": "way/209829321"
+      "hours_week": null,
+      "hours_source": null,
+      "osm_key": null
     },
     {
       "spot_id": "dm-star",
@@ -1600,6 +1487,7 @@
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
       "hours_week": [
+        null,
         [
           7.0,
           20.0
@@ -1620,14 +1508,7 @@
           7.0,
           20.0
         ],
-        [
-          7.0,
-          20.0
-        ],
-        [
-          7.0,
-          20.0
-        ]
+        null
       ],
       "hours_source": "openstreetmap",
       "osm_key": "node/6291896890"
@@ -1801,38 +1682,9 @@
       "inspection_count": 3,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": [
-        [
-          8.0,
-          16.0
-        ],
-        [
-          8.0,
-          16.0
-        ],
-        [
-          8.0,
-          16.0
-        ],
-        [
-          8.0,
-          16.0
-        ],
-        [
-          8.0,
-          16.0
-        ],
-        [
-          8.0,
-          16.0
-        ],
-        [
-          8.0,
-          16.0
-        ]
-      ],
-      "hours_source": "openstreetmap",
-      "osm_key": "node/14152329587"
+      "hours_week": null,
+      "hours_source": null,
+      "osm_key": null
     },
     {
       "spot_id": "hp-library",
@@ -2232,38 +2084,9 @@
       "inspection_count": 5,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": [
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          15.0
-        ],
-        [
-          7.0,
-          15.0
-        ],
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ],
-        [
-          7.0,
-          17.0
-        ]
-      ],
-      "hours_source": "openstreetmap",
-      "osm_key": "node/3575070894"
+      "hours_week": null,
+      "hours_source": null,
+      "osm_key": null
     },
     {
       "spot_id": "logan-collective",
@@ -2798,8 +2621,34 @@
       "inspection_count": null,
       "failed_inspection_count": null,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
+      "hours_week": [
+        [
+          10.0,
+          17.0
+        ],
+        null,
+        [
+          10.0,
+          17.0
+        ],
+        [
+          10.0,
+          17.0
+        ],
+        [
+          10.0,
+          17.0
+        ],
+        [
+          10.0,
+          17.0
+        ],
+        [
+          10.0,
+          17.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
       "osm_key": "way/202372249"
     },
     {
@@ -2871,32 +2720,9 @@
       "inspection_count": 2,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": [
-        [
-          10.0,
-          16.0
-        ],
-        [
-          10.0,
-          15.0
-        ],
-        [
-          10.0,
-          15.0
-        ],
-        [
-          10.0,
-          15.0
-        ],
-        [
-          10.0,
-          15.0
-        ],
-        null,
-        null
-      ],
-      "hours_source": "openstreetmap",
-      "osm_key": "node/14349857077"
+      "hours_week": null,
+      "hours_source": null,
+      "osm_key": null
     },
     {
       "spot_id": "pqb",
@@ -3000,31 +2826,31 @@
       "hours_week": [
         [
           7.0,
-          15.0
+          14.0
         ],
         [
           7.0,
-          15.0
+          14.0
         ],
         [
           7.0,
-          15.0
+          14.0
         ],
         [
           7.0,
-          15.0
+          14.0
         ],
         [
           7.0,
-          15.0
+          14.0
         ],
         [
           7.0,
-          15.0
+          14.0
         ],
         [
           7.0,
-          15.0
+          14.0
         ]
       ],
       "hours_source": "openstreetmap",
@@ -3063,38 +2889,9 @@
       "inspection_count": 3,
       "failed_inspection_count": 0,
       "inspector_marked_closed": false,
-      "hours_week": [
-        [
-          7.0,
-          14.0
-        ],
-        [
-          7.0,
-          14.0
-        ],
-        [
-          7.0,
-          14.0
-        ],
-        [
-          7.0,
-          14.0
-        ],
-        [
-          7.0,
-          14.0
-        ],
-        [
-          7.0,
-          14.0
-        ],
-        [
-          7.0,
-          14.0
-        ]
-      ],
-      "hours_source": "openstreetmap",
-      "osm_key": "node/9543486017"
+      "hours_week": null,
+      "hours_source": null,
+      "osm_key": null
     },
     {
       "spot_id": "quimbys",
@@ -3577,7 +3374,11 @@
       "hours_week": [
         [
           8.0,
-          24.0
+          25.0
+        ],
+        [
+          8.0,
+          25.0
         ],
         [
           8.0,
@@ -3589,11 +3390,7 @@
         ],
         [
           8.0,
-          24.0
-        ],
-        [
-          8.0,
-          24.0
+          25.0
         ],
         [
           8.0,
