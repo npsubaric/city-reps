@@ -210,9 +210,38 @@
       "inspection_count": 4,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        [
+          8.0,
+          22.0
+        ],
+        [
+          7.0,
+          22.0
+        ],
+        [
+          7.0,
+          22.0
+        ],
+        [
+          7.0,
+          22.0
+        ],
+        [
+          7.0,
+          22.0
+        ],
+        [
+          7.0,
+          25.0
+        ],
+        [
+          7.0,
+          25.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "node/11289313459"
     },
     {
       "spot_id": "bn-wicker",
@@ -451,9 +480,38 @@
       "inspection_count": 4,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        [
+          9.0,
+          26.0
+        ],
+        [
+          9.0,
+          24.5
+        ],
+        [
+          9.0,
+          24.5
+        ],
+        [
+          9.0,
+          24.5
+        ],
+        [
+          9.0,
+          26.0
+        ],
+        [
+          9.0,
+          26.0
+        ],
+        [
+          9.0,
+          27.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "node/2732205615"
     },
     {
       "spot_id": "calida",
@@ -524,9 +582,38 @@
       "inspection_count": 3,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "node/6301631402"
     },
     {
       "spot_id": "center-order",
@@ -708,9 +795,35 @@
       "inspection_count": 3,
       "failed_inspection_count": 0,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        null,
+        [
+          8.0,
+          15.0
+        ],
+        [
+          8.0,
+          15.0
+        ],
+        [
+          8.0,
+          15.0
+        ],
+        [
+          8.0,
+          15.0
+        ],
+        [
+          8.0,
+          15.0
+        ],
+        [
+          8.0,
+          15.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "node/4697800145"
     },
     {
       "spot_id": "colectivo",
@@ -1012,9 +1125,38 @@
       "inspection_count": 1,
       "failed_inspection_count": 0,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        [
+          8.0,
+          12.0
+        ],
+        [
+          8.0,
+          12.0
+        ],
+        [
+          8.0,
+          12.0
+        ],
+        [
+          8.0,
+          12.0
+        ],
+        [
+          8.0,
+          12.0
+        ],
+        [
+          8.0,
+          12.0
+        ],
+        [
+          8.0,
+          12.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "way/209829321"
     },
     {
       "spot_id": "dm-star",
@@ -1045,7 +1187,7 @@
       "last_inspection_type": "CANVASS",
       "last_inspection_result": "PASS",
       "last_violation_count": 8,
-      "last_violations": "36. THERMOMETERS PROVIDED & ACCURATE - Comments: MUST PROVIDE A THERMOMETER FOR HOT HOLDING UNIT. | 39. CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY - Comments: MUST PROVIDE A SPLASH GUARD AT HAND SINK NEXT TO 3- COMPARTMENT SINK. | 39. CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY - Comments: MUST REMOVE RAOSTED COFFEE BEANS FROM HALLWAY LEADING TO 2ND FL. TO PREVENT CROSS CONTAMINATION AND STORE PROPERLY. | 47. FOOD & NON-FOOD CONTACT SURFACES CLEANABLE, PROPERLY DESIGNED, CONSTRUCTED & USED - Comments: MUST REPAIR OR REPLACE GAP ON MILK COOLER. | 47. FOOD & NON-FOOD CONTACT SURFACES CLEANABLE, PROPERLY DESIGNED, CONSTRUCTED & USED - Comments: MUST ELIMINATE CRATES USED FOR FOOD STORAGE AND PROVIDE ADEQUATE SHELVING UNITS. | 49. NON-FOOD/FOOD CONTACT SURFACES CLEAN - Comments: MUST CLEAN DEBRIS BUILD UP FROM COOLERS AND STORAGE CABINETS. | 55. PHYSICAL FACILITIES INSTALLED, MAINTAINED & CLEAN - Comments: MUST REPAIR OR REPLACE BROKEN FLOOR TILES IN PREP AREA. | 55. PHYSICAL FACILITIES INSTALLED, MAINTAINED & CLEAN - Comments: MUST CLEAN DEBRIS BUILD UP FROM FLOOR UNDER,AROUND,ALONG WALL BASES IN PREP/DISH WASHING AREAS.",
+      "last_violations": "36. THERMOMETERS PROVIDED & ACCURATE - Comments: MUST PROVIDE A THERMOMETER FOR HOT HOLDING UNIT. | 39. CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY - Comments: MUST PROVIDE A SPLASH GUARD AT HAND SINK NEXT TO 3- COMPARTMENT SINK. | 39. CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY - Comments: MUST REMOVE RAOSTED COFFEE BEANS FROM HALLWAY LEADING TO 2ND FL. TO PREVENT CROSS CONTAMINATION AND STORE PROPERLY. | 47. FOOD & NON-FOOD CONTACT SURFACES CLEANABLE, PROPERLY DESIGNED, CONSTRUCTED & USED - Comments: MUST ELIMINATE CRATES USED FOR FOOD STORAGE AND PROVIDE ADEQUATE SHELVING UNITS. | 47. FOOD & NON-FOOD CONTACT SURFACES CLEANABLE, PROPERLY DESIGNED, CONSTRUCTED & USED - Comments: MUST REPAIR OR REPLACE GAP ON MILK COOLER. | 49. NON-FOOD/FOOD CONTACT SURFACES CLEAN - Comments: MUST CLEAN DEBRIS BUILD UP FROM COOLERS AND STORAGE CABINETS. | 55. PHYSICAL FACILITIES INSTALLED, MAINTAINED & CLEAN - Comments: MUST REPAIR OR REPLACE BROKEN FLOOR TILES IN PREP AREA. | 55. PHYSICAL FACILITIES INSTALLED, MAINTAINED & CLEAN - Comments: MUST CLEAN DEBRIS BUILD UP FROM FLOOR UNDER,AROUND,ALONG WALL BASES IN PREP/DISH WASHING AREAS.",
       "inspection_count": 1,
       "failed_inspection_count": 0,
       "inspector_marked_closed": false,
@@ -1344,7 +1486,7 @@
       "last_inspection_type": "CANVASS",
       "last_inspection_result": "PASS",
       "last_violation_count": 2,
-      "last_violations": "39. CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY - Comments: Pottery plants stored above food production area, instructed to remove. | 39. CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY - Comments: Food container stored under sewer lines in basement, instructed to enclose or move food containers.",
+      "last_violations": "39. CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY - Comments: Food container stored under sewer lines in basement, instructed to enclose or move food containers.  | 39. CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY - Comments: Pottery plants stored above food production area, instructed to remove.",
       "inspection_count": 2,
       "failed_inspection_count": 0,
       "inspector_marked_closed": false,
@@ -1487,7 +1629,6 @@
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
       "hours_week": [
-        null,
         [
           7.0,
           20.0
@@ -1508,7 +1649,14 @@
           7.0,
           20.0
         ],
-        null
+        [
+          7.0,
+          20.0
+        ],
+        [
+          7.0,
+          20.0
+        ]
       ],
       "hours_source": "openstreetmap",
       "osm_key": "node/6291896890"
@@ -1682,9 +1830,38 @@
       "inspection_count": 3,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        [
+          8.0,
+          16.0
+        ],
+        [
+          8.0,
+          16.0
+        ],
+        [
+          8.0,
+          16.0
+        ],
+        [
+          8.0,
+          16.0
+        ],
+        [
+          8.0,
+          16.0
+        ],
+        [
+          8.0,
+          16.0
+        ],
+        [
+          8.0,
+          16.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "node/14152329587"
     },
     {
       "spot_id": "hp-library",
@@ -2084,9 +2261,38 @@
       "inspection_count": 5,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          15.0
+        ],
+        [
+          7.0,
+          15.0
+        ],
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ],
+        [
+          7.0,
+          17.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "node/3575070894"
     },
     {
       "spot_id": "logan-collective",
@@ -2621,34 +2827,8 @@
       "inspection_count": null,
       "failed_inspection_count": null,
       "inspector_marked_closed": false,
-      "hours_week": [
-        [
-          10.0,
-          17.0
-        ],
-        null,
-        [
-          10.0,
-          17.0
-        ],
-        [
-          10.0,
-          17.0
-        ],
-        [
-          10.0,
-          17.0
-        ],
-        [
-          10.0,
-          17.0
-        ],
-        [
-          10.0,
-          17.0
-        ]
-      ],
-      "hours_source": "openstreetmap",
+      "hours_week": null,
+      "hours_source": null,
       "osm_key": "way/202372249"
     },
     {
@@ -2720,9 +2900,32 @@
       "inspection_count": 2,
       "failed_inspection_count": 1,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        [
+          10.0,
+          16.0
+        ],
+        [
+          10.0,
+          15.0
+        ],
+        [
+          10.0,
+          15.0
+        ],
+        [
+          10.0,
+          15.0
+        ],
+        [
+          10.0,
+          15.0
+        ],
+        null,
+        null
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "node/14349857077"
     },
     {
       "spot_id": "pqb",
@@ -2826,31 +3029,31 @@
       "hours_week": [
         [
           7.0,
-          14.0
+          15.0
         ],
         [
           7.0,
-          14.0
+          15.0
         ],
         [
           7.0,
-          14.0
+          15.0
         ],
         [
           7.0,
-          14.0
+          15.0
         ],
         [
           7.0,
-          14.0
+          15.0
         ],
         [
           7.0,
-          14.0
+          15.0
         ],
         [
           7.0,
-          14.0
+          15.0
         ]
       ],
       "hours_source": "openstreetmap",
@@ -2889,9 +3092,38 @@
       "inspection_count": 3,
       "failed_inspection_count": 0,
       "inspector_marked_closed": false,
-      "hours_week": null,
-      "hours_source": null,
-      "osm_key": null
+      "hours_week": [
+        [
+          7.0,
+          14.0
+        ],
+        [
+          7.0,
+          14.0
+        ],
+        [
+          7.0,
+          14.0
+        ],
+        [
+          7.0,
+          14.0
+        ],
+        [
+          7.0,
+          14.0
+        ],
+        [
+          7.0,
+          14.0
+        ],
+        [
+          7.0,
+          14.0
+        ]
+      ],
+      "hours_source": "openstreetmap",
+      "osm_key": "node/9543486017"
     },
     {
       "spot_id": "quimbys",
@@ -3374,11 +3606,7 @@
       "hours_week": [
         [
           8.0,
-          25.0
-        ],
-        [
-          8.0,
-          25.0
+          24.0
         ],
         [
           8.0,
@@ -3390,7 +3618,11 @@
         ],
         [
           8.0,
-          25.0
+          24.0
+        ],
+        [
+          8.0,
+          24.0
         ],
         [
           8.0,
